@@ -1,3 +1,36 @@
 Name: Sylvester Owusu Mathias
-Level: SHS
+School: Commenço Technical Institute
+Age: 17
+Level: SHS 2
+Program: General Science
 Country: Ghana
+
+Internship:
+Institution: People’s Institution (Financial Teaching Hospital)
+Role: IT / Technical Intern
+Focus Areas:
+- Basic computer networking
+- Technical support
+- Learning real-world ICT systems
+
+Technical Interests:
+- Software Development
+- Computer Networking
+
+Currently Learning:
+- Git and GitHub
+- Basic Web Development
+- Networking fundamentals (using Packet Tracer)
+
+Skills (Beginner Level):
+- Git version control
+- GitHub collaboration
+- Basic computer networking
+- Technical support basics
+- Problem solving
+
+Career Goal:
+To become a Software Engineer and Network Engineer and build useful technology solutions.
+``
+
+
